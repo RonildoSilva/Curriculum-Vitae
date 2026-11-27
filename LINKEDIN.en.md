@@ -104,9 +104,11 @@ Bullet format: `action verb + deliverable + number`. `[ ]` marks numbers you nee
 
 - Mar 2026 to present · Florianópolis, Santa Catarina, Brazil · `[ ]` Remote / Hybrid / On-site
 - Employer: WeCogno (formerly DataRisk; the GitHub organization is still named datarisk-io). Enter it as "WeCogno" and, if the LinkedIn company page still shows DataRisk, pick that page so the logo stays linked.
+- The company context line comes from WeCogno's institutional deck (figures validated by the company on Nov 25, 2026). It describes the company, not your own work.
 - Numbers come from the git history of churn-ai (Mar 16 to May 13, 2026) and datarisk-churnai-platform (Jun 1 to Aug 25, 2026), counting only commits you authored.
 
 ```
+WeCogno (formerly Datarisk, founded 2017): data science and AI through Machine Learning as a Service, with more than 1 billion scores computed and more than 600 AI solutions delivered across 10 industries.
 Churn-prevention SaaS for health-plan operators: backend, data pipeline and AI layer (RAG and LLM). Monorepo with FastAPI, SQLAlchemy 2.0 async, PostgreSQL 16 with pgvector, Airflow and React.
 • Delivered 236 commits and 22 merged pull requests in 6 months, about 50,000 lines added across two repositories (initial API and platform).
 • Built the RAG chat backend: PDF and DOCX ingestion with chunking and pgvector embeddings, conversation history, per-tenant prompts and streaming responses (SSE).
@@ -129,10 +131,12 @@ University lecturer in computing programs: web development, computer networks, c
 • Supervise 8 undergraduate theses and the supervised internship in web development.
 • Lead the GPISE research project (Academic Radar) on student dropout in higher education, using educational process mining and synthetic records calibrated on the national higher-education census (INEP).
 • Co-authored with two advisees the paper "From Process Complexity to Attendance Trajectory", presented at the 21st Brazilian Congress of Systems (Uni-FACEF, Nov 2026), with open code and data on Zenodo (DOI 10.5281/zenodo.23516272).
+• Authored the course materials for the 60-hour Artificial Intelligence course in the online Information Systems program: e-book, video lectures and practice exercises across 15 modules.
+• Organized the 30-hour extension course "Beyond Play: Build Your Own Games" (Oct 2026) and advised two community outreach projects with local small businesses, presented at UniCatólica's 5th Outreach Seminar (May 2026), where I also served as an evaluator.
 ```
 
-Skills: Teaching · Thesis Supervision · Process Mining · Scientific Research · Web Development · Computer Networks · Artificial Intelligence
-Media: `portfolio/04-producao-cientifica/certificado-apresentacao-cbs-2026-radar-de-evasao.pdf` and https://doi.org/10.5281/zenodo.23516272
+Skills: Teaching · Thesis Supervision · Process Mining · Scientific Research · Web Development · Computer Networks · Artificial Intelligence · Instructional Design · Online Education · University Outreach
+Media: `portfolio/04-producao-cientifica/certificado-apresentacao-cbs-2026-radar-de-evasao.pdf`, https://doi.org/10.5281/zenodo.23516272 and `portfolio/05-docencia/declaracao-conteudista-inteligencia-artificial-unicatolica-2026.pdf`
 
 ### 5.3 Fundação Cearense de Pesquisa e Cultura (FCPC) · Backend Developer
 

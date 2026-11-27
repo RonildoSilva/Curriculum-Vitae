@@ -193,9 +193,11 @@ competências para associar (campo "Competências" dentro da experiência) e uma
 - Local: **Florianópolis, Santa Catarina, Brasil** (corrigir: hoje está gravado como "Флорианополис, SC")
 - Modelo: `[ ]` Remoto / Híbrido / Presencial
 - Empresa: WeCogno (antiga DataRisk; a organização no GitHub ainda se chama datarisk-io). Registre como "WeCogno" e, se a página da empresa no LinkedIn ainda estiver como DataRisk, selecione-a para manter o logo vinculado.
+- Fonte da linha de contexto da empresa: apresentação institucional da WeCogno (números validados pela empresa em 25/11/2026). É dado da empresa, não entrega sua.
 - Fonte dos números: histórico git de churn-ai (16 mar a 13 mai 2026) e datarisk-churnai-platform (1 jun a 25 ago 2026), contando só commits de autoria sua.
 
 ```
+WeCogno (antiga Datarisk, fundada em 2017): ciência de dados e IA com Machine Learning as a Service, mais de 1 bilhão de scores calculados e mais de 600 soluções de IA entregues em 10 verticais.
 Plataforma SaaS de prevenção de churn para operadoras de planos de saúde: backend, pipeline de dados e camada de IA (RAG e LLM). Monorepo com FastAPI, SQLAlchemy 2.0 async, PostgreSQL 16 com pgvector, Airflow e React.
 • Entreguei 236 commits e 22 pull requests mergeados em 6 meses, cerca de 50 mil linhas adicionadas em dois repositórios (API inicial e plataforma).
 • Construí o backend do chat com RAG: ingestão de PDF e DOCX com chunking e embeddings em pgvector, histórico de conversas, prompts por tenant e respostas em streaming (SSE).
@@ -213,17 +215,19 @@ Mídia: `[ ]` página pública do produto ou post de lançamento, se houver. Os 
 ### 6.2 Centro Universitário Católica de Quixadá (UniCatólica) · Professor Assistente
 
 - Período: fev 2026 até o momento · Quixadá, CE · Presencial · meio período (12 h/semana)
-- Fonte: Lattes (vínculo celetista, Professor Assistente, 12 h), certificado do 21º CBS e registro no Zenodo.
+- Fonte: Lattes (vínculo celetista, Professor Assistente, 12 h), certificado do 21º CBS, registro no Zenodo, declaração de conteudista do CEAD (18/11/2026) e certificados de extensão da UniCatólica (2026).
 
 ```
 Professor de ensino superior nos cursos de computação: desenvolvimento web, redes de computadores, arquitetura de computadores e inteligência artificial.
 • Oriento 8 trabalhos de conclusão de curso e o estágio supervisionado em desenvolvimento web.
 • Coordeno o projeto de pesquisa GPISE (Radar Acadêmico) sobre evasão no ensino superior, com mineração de processos educacionais e dados sintéticos calibrados pelo Censo da Educação Superior (INEP).
 • Publiquei com dois orientandos o artigo "Da Complexidade do Processo à Trajetória de Presença", apresentado no 21º Congresso Brasileiro de Sistemas (Uni-FACEF, nov 2026) e publicado nos anais (DOI 10.29327/5988556), com código e dados abertos no Zenodo (DOI 10.5281/zenodo.23516272).
+• Produzi como conteudista o material didático da disciplina Inteligência Artificial (60 h) do curso EaD de Sistemas de Informação: e-book, videoaulas e exercícios de aprendizagem em 15 módulos.
+• Organizei o curso de extensão "Além do Play: Aprenda a Criar Jogos Personalizados" (30 h, out 2026) e orientei duas ações extensionistas com pequenos negócios locais, apresentadas no V Seminário de Ações Extensionistas da UniCatólica (mai 2026), do qual também fui avaliador.
 ```
 
-Competências: Docência · Orientação de TCC · Mineração de Processos · Pesquisa Científica · Desenvolvimento Web · Redes de Computadores · Inteligência Artificial
-Mídia: `portfolio/04-producao-cientifica/certificado-apresentacao-cbs-2026-radar-de-evasao.pdf` e https://doi.org/10.5281/zenodo.23516272
+Competências: Docência · Orientação de TCC · Mineração de Processos · Pesquisa Científica · Desenvolvimento Web · Redes de Computadores · Inteligência Artificial · Design Instrucional · Educação a Distância · Extensão Universitária
+Mídia: `portfolio/04-producao-cientifica/certificado-apresentacao-cbs-2026-radar-de-evasao.pdf`, https://doi.org/10.5281/zenodo.23516272 e `portfolio/05-docencia/declaracao-conteudista-inteligencia-artificial-unicatolica-2026.pdf`
 
 ### 6.3 Fundação Cearense de Pesquisa e Cultura (FCPC) · Desenvolvedor Back-end
 
@@ -679,6 +683,7 @@ A seção ainda não existe no perfil. Criar em "Adicionar seção" → "Conquis
 | Diretor de Relações Públicas | Centro Acadêmico de Ciência da Computação (CACC), UFC Quixadá | jun 2015 a jun 2016 (já no perfil) |
 | Ministrante de oficina       | FLISOL 2017, UFC                                              | abr 2017                           |
 | Facilitador                  | Google Cloud Arcade                                           | 2025                               |
+| Organizador de curso de extensão (Além do Play, 30 h) | UniCatólica                       | out 2026                           |
 
 ---
 

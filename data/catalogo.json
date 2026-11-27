@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-11-11",
- "total": 238,
+ "gerado_em": "2026-11-27",
+ "total": 243,
  "categorias": [
   {
    "id": "01-formacao-academica",
@@ -30,7 +30,7 @@
    "id": "05-docencia",
    "nome": "Docência e Monitoria",
    "descricao": "Atuação como monitor, instrutor e estágio em docência.",
-   "quantidade": 12
+   "quantidade": 13
   },
   {
    "id": "06-projetos-pesquisa",
@@ -42,7 +42,7 @@
    "id": "07-eventos-e-premios",
    "nome": "Eventos e Prêmios",
    "descricao": "Participação, oficinas ministradas e premiações.",
-   "quantidade": 15
+   "quantidade": 19
   },
   {
    "id": "08-cursos",
@@ -845,6 +845,21 @@
    "nota": "Coautoria com os orientandos Francisca Bianca da Silva e Isaac da Silva Viana. Publicado nos anais (DOI do volume 10.29327/5988556; o artigo não tem DOI próprio). Código e dados de reprodução no Zenodo (DOI 10.5281/zenodo.23516272, v1.0.0)."
   },
   {
+   "arquivo": "portfolio/05-docencia/declaracao-conteudista-inteligencia-artificial-unicatolica-2026.pdf",
+   "titulo": "Declaração de Conteudista — Material Didático de Inteligência Artificial (EaD)",
+   "categoria": "05-docencia",
+   "categoria_nome": "Docência e Monitoria",
+   "plataforma": null,
+   "emissor": "UniCatólica",
+   "data": "2026-11-18",
+   "ano": 2026,
+   "horas": null,
+   "credencial": null,
+   "tipo": "pdf",
+   "tamanho": 288164,
+   "nota": "Material didático de 15 módulos (e-book, videoaulas e exercícios de aprendizagem) da disciplina Inteligência Artificial (60 h) do curso de Sistemas de Informação, produzido em 2026 para o Centro de Produção de Material Didático (CEAD). A disciplina tem 60 h; o campo horas fica vazio porque não é carga de formação. Versão tarjada: CPF e assinatura cobertos."
+  },
+  {
    "arquivo": "portfolio/05-docencia/plano-de-trabalho-e-projeto-de-pesquisa-2025.pdf",
    "titulo": "Plano de Trabalho e Projeto de Pesquisa 2025",
    "categoria": "05-docencia",
@@ -1095,6 +1110,66 @@
    "credencial": null,
    "tipo": "pdf",
    "tamanho": 80152
+  },
+  {
+   "arquivo": "portfolio/07-eventos-e-premios/alem-do-play-organizador-curso-criacao-de-jogos-2026.pdf",
+   "titulo": "Além do Play: Aprenda a Criar Jogos Personalizados — Organizador do Curso",
+   "categoria": "07-eventos-e-premios",
+   "categoria_nome": "Eventos e Prêmios",
+   "plataforma": null,
+   "emissor": "UniCatólica",
+   "data": "2026-10-31",
+   "ano": 2026,
+   "horas": 30,
+   "credencial": "ADPACJP026011079",
+   "tipo": "pdf",
+   "tamanho": 585377,
+   "nota": "Curso de extensão promovido pelo curso de Sistemas de Informação, de 3 a 31 de outubro de 2026. Validação em online2.fcrs.edu.br/portalcertificados."
+  },
+  {
+   "arquivo": "portfolio/07-eventos-e-premios/v-seminario-extensao-unicatolica-2026-avaliador.pdf",
+   "titulo": "V Seminário de Ações Extensionistas da UniCatólica — Avaliador",
+   "categoria": "07-eventos-e-premios",
+   "categoria_nome": "Eventos e Prêmios",
+   "plataforma": null,
+   "emissor": "UniCatólica",
+   "data": "2026-05-26",
+   "ano": 2026,
+   "horas": 4,
+   "credencial": "VSDAEDU02605591",
+   "tipo": "pdf",
+   "tamanho": 585385,
+   "nota": "Promovido pela Pró-Reitoria de Pós-Graduação, Pesquisa e Extensão. Validação em online2.fcrs.edu.br/portalcertificados."
+  },
+  {
+   "arquivo": "portfolio/07-eventos-e-premios/v-seminario-extensao-unicatolica-2026-orientador-requisitos-artfoto.pdf",
+   "titulo": "V Seminário de Ações Extensionistas da UniCatólica — Orientador: Requisitos em Foco, Diagnóstico para Soluções em TI na Empresa ArtFoto Digital",
+   "categoria": "07-eventos-e-premios",
+   "categoria_nome": "Eventos e Prêmios",
+   "plataforma": null,
+   "emissor": "UniCatólica",
+   "data": "2026-05-26",
+   "ano": 2026,
+   "horas": 2,
+   "credencial": "REFPSETNEAD02607969",
+   "tipo": "pdf",
+   "tamanho": 585463,
+   "nota": "Promovido pela Pró-Reitoria de Pós-Graduação, Pesquisa e Extensão. Validação em online2.fcrs.edu.br/portalcertificados."
+  },
+  {
+   "arquivo": "portfolio/07-eventos-e-premios/v-seminario-extensao-unicatolica-2026-orientador-tecnologia-pequenos-empreendimentos.pdf",
+   "titulo": "V Seminário de Ações Extensionistas da UniCatólica — Orientador: Tecnologia e Organização de Processos em Pequenos Empreendimentos",
+   "categoria": "07-eventos-e-premios",
+   "categoria_nome": "Eventos e Prêmios",
+   "plataforma": null,
+   "emissor": "UniCatólica",
+   "data": "2026-05-26",
+   "ano": 2026,
+   "horas": 2,
+   "credencial": "TEODPEPE02607981",
+   "tipo": "pdf",
+   "tamanho": 585451,
+   "nota": "Promovido pela Pró-Reitoria de Pós-Graduação, Pesquisa e Extensão. Validação em online2.fcrs.edu.br/portalcertificados."
   },
   {
    "arquivo": "portfolio/07-eventos-e-premios/formacao-em-lideranca.jpeg",
