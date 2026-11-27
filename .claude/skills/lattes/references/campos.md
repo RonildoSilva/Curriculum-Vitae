@@ -205,3 +205,7 @@ Tamanho-alvo: 8 a 15 cursos, os mais recentes e aderentes primeiro. Para remover
 | Certificação profissional com exame (`portfolio/03-certificacoes/`) | Dados gerais → Outras informações relevantes; nunca Formação complementar sem carga horária, nem Prêmios e títulos |
 | Curso livre (`portfolio/08-cursos/`) | Formação complementar, só o que passa nos três filtros de [o que entra](#formação-complementar-o-que-entra) |
 | Best Paper, menção honrosa | Prêmios e títulos |
+| Declaração de conteudista (e-book, videoaulas) | Produção Técnica → Desenvolvimento de material didático ou instrucional, com popularização de CeT sim; se o e-book tiver ISBN, também Livros e capítulos |
+| Certificado de organizador de curso ou evento | Eventos → Organização de eventos; só vira Curso de curta duração ministrado com comprovante de ministrante |
+| Certificado de avaliador de trabalhos em evento | Bancas → Participação em bancas de comissões julgadoras (natureza Outra) |
+| Certificado de orientador de trabalho de extensão | Orientações concluídas → Orientação de outra natureza, uma entrada por aluno (pedir os nomes), mais uma Participação no evento |
