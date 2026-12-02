@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-11-27",
- "total": 243,
+ "gerado_em": "2026-12-01",
+ "total": 260,
  "categorias": [
   {
    "id": "01-formacao-academica",
@@ -12,7 +12,7 @@
    "id": "02-idiomas",
    "nome": "Idiomas",
    "descricao": "Certificados e avaliações de proficiência em língua estrangeira.",
-   "quantidade": 23
+   "quantidade": 24
   },
   {
    "id": "03-certificacoes",
@@ -24,7 +24,7 @@
    "id": "04-producao-cientifica",
    "nome": "Produção Científica",
    "descricao": "Artigos, resumos e trabalhos apresentados em eventos.",
-   "quantidade": 13
+   "quantidade": 18
   },
   {
    "id": "05-docencia",
@@ -42,19 +42,19 @@
    "id": "07-eventos-e-premios",
    "nome": "Eventos e Prêmios",
    "descricao": "Participação, oficinas ministradas e premiações.",
-   "quantidade": 19
+   "quantidade": 21
   },
   {
    "id": "08-cursos",
    "nome": "Cursos",
    "descricao": "Cursos livres concluídos, por plataforma.",
-   "quantidade": 146
+   "quantidade": 154
   },
   {
    "id": "09-curriculo",
    "nome": "Currículo",
    "descricao": "Versões do currículo e do Lattes.",
-   "quantidade": 6
+   "quantidade": 7
   }
  ],
  "itens": [
@@ -3508,6 +3508,244 @@
    "credencial": null,
    "tipo": "txt",
    "tamanho": 1039
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/02-idiomas/certificado-urca-minicurso-lingua-inglesa.jpg",
+   "titulo": "Minicurso em Língua Inglesa",
+   "categoria": "02-idiomas",
+   "categoria_nome": "Idiomas",
+   "plataforma": null,
+   "emissor": "URCA",
+   "data": null,
+   "ano": 2004,
+   "horas": 60,
+   "credencial": null,
+   "tipo": "jpg",
+   "tamanho": 1102838
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/04-producao-cientifica/resumo-estendido-2015.pdf",
+   "titulo": "Encontros Universitários 2015 — Anais de Resumos Estendidos",
+   "categoria": "04-producao-cientifica",
+   "categoria_nome": "Produção Científica",
+   "plataforma": null,
+   "emissor": "UFC",
+   "data": null,
+   "ano": 2015,
+   "horas": null,
+   "credencial": null,
+   "tipo": "pdf",
+   "tamanho": 35129963
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/04-producao-cientifica/encontros-universitarios-2016-quixada.pdf",
+   "titulo": "Encontros Universitários 2016 — Anais (Campus Quixadá)",
+   "categoria": "04-producao-cientifica",
+   "categoria_nome": "Produção Científica",
+   "plataforma": null,
+   "emissor": "UFC",
+   "data": null,
+   "ano": 2016,
+   "horas": null,
+   "credencial": null,
+   "tipo": "pdf",
+   "tamanho": 37895040
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/04-producao-cientifica/encontros-universitarios-2017.pdf",
+   "titulo": "Encontros Universitários 2017 — Anais",
+   "categoria": "04-producao-cientifica",
+   "categoria_nome": "Produção Científica",
+   "plataforma": null,
+   "emissor": "UFC",
+   "data": null,
+   "ano": 2017,
+   "horas": null,
+   "credencial": null,
+   "tipo": "pdf",
+   "tamanho": 69261735
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/04-producao-cientifica/eu-2018.pdf",
+   "titulo": "Encontros Universitários 2018 — Anais",
+   "categoria": "04-producao-cientifica",
+   "categoria_nome": "Produção Científica",
+   "plataforma": null,
+   "emissor": "UFC",
+   "data": null,
+   "ano": 2018,
+   "horas": null,
+   "credencial": null,
+   "tipo": "pdf",
+   "tamanho": 82462975
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/04-producao-cientifica/resumos-estendidos-eu-2019.pdf",
+   "titulo": "Encontros Universitários 2019 — Anais de Resumos Estendidos",
+   "categoria": "04-producao-cientifica",
+   "categoria_nome": "Produção Científica",
+   "plataforma": null,
+   "emissor": "UFC",
+   "data": null,
+   "ano": 2019,
+   "horas": null,
+   "credencial": null,
+   "tipo": "pdf",
+   "tamanho": 77767002
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/07-eventos-e-premios/2015-06-03-declaracao-ufc-olimpiada-de-programacao.jpg",
+   "titulo": "Olimpíada de Programação — Competidor",
+   "categoria": "07-eventos-e-premios",
+   "categoria_nome": "Eventos e Prêmios",
+   "plataforma": null,
+   "emissor": "UFC",
+   "data": "2015-06-03",
+   "ano": 2015,
+   "horas": 5,
+   "credencial": null,
+   "tipo": "jpg",
+   "tamanho": 1646504
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/07-eventos-e-premios/2015-06-03-certificado-merito-meia-maratona-de-programacao.jpg",
+   "titulo": "Meia Maratona de Programação — Certificado de Mérito",
+   "categoria": "07-eventos-e-premios",
+   "categoria_nome": "Eventos e Prêmios",
+   "plataforma": null,
+   "emissor": "UFC",
+   "data": "2015-06-03",
+   "ano": 2015,
+   "horas": null,
+   "credencial": null,
+   "tipo": "jpg",
+   "tamanho": 4370392
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/08-cursos/microsoft/2013-03-23-certificado-mva-fundamentos-do-desenvolvimento-de-software.jpg",
+   "titulo": "Fundamentos do Desenvolvimento de Software (certificado digitalizado)",
+   "categoria": "08-cursos",
+   "categoria_nome": "Cursos",
+   "plataforma": "Microsoft",
+   "emissor": "Microsoft",
+   "data": "2013-03-23",
+   "ano": 2013,
+   "horas": null,
+   "credencial": null,
+   "tipo": "jpg",
+   "tamanho": 540222
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/08-cursos/outros/2011-certificado-ifce-cedro-programacao-para-web-frente.jpg",
+   "titulo": "Programação para Web",
+   "categoria": "08-cursos",
+   "categoria_nome": "Cursos",
+   "plataforma": "Outros",
+   "emissor": "IFCE",
+   "data": "2011-10-31",
+   "ano": 2011,
+   "horas": 80,
+   "credencial": null,
+   "tipo": "jpg",
+   "tamanho": 1163145
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/08-cursos/outros/2011-certificado-ifce-cedro-programacao-para-web-verso.jpg",
+   "titulo": "Programação para Web — Conteúdo programático (verso)",
+   "categoria": "08-cursos",
+   "categoria_nome": "Cursos",
+   "plataforma": "Outros",
+   "emissor": "IFCE",
+   "data": "2011-10-31",
+   "ano": 2011,
+   "horas": 80,
+   "credencial": null,
+   "tipo": "jpg",
+   "tamanho": 2204504
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/08-cursos/outros/2013-05-28-certificado-fvs-minicurso-criacao-de-paginas-web.jpg",
+   "titulo": "Minicurso Criação de Páginas Web",
+   "categoria": "08-cursos",
+   "categoria_nome": "Cursos",
+   "plataforma": "Outros",
+   "emissor": "Faculdade Vale do Salgado",
+   "data": "2013-05-28",
+   "ano": 2013,
+   "horas": 4,
+   "credencial": null,
+   "tipo": "jpg",
+   "tamanho": 1669181
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/08-cursos/outros/2013-05-certificado-fvs-minicurso-montagem-e-manutencao.jpg",
+   "titulo": "Minicurso Montagem e Manutenção de Computadores",
+   "categoria": "08-cursos",
+   "categoria_nome": "Cursos",
+   "plataforma": "Outros",
+   "emissor": "Faculdade Vale do Salgado",
+   "data": null,
+   "ano": 2013,
+   "horas": 4,
+   "credencial": null,
+   "tipo": "jpg",
+   "tamanho": 1654549
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/08-cursos/outros/certificado-iped-curso-de-java.jpg",
+   "titulo": "Curso de Java",
+   "categoria": "08-cursos",
+   "categoria_nome": "Cursos",
+   "plataforma": "Outros",
+   "emissor": "IPED",
+   "data": "2013-05-26",
+   "ano": 2013,
+   "horas": 20,
+   "credencial": null,
+   "tipo": "jpg",
+   "tamanho": 1553781
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/08-cursos/outros/certificado-new-treinner-operador-de-micro.jpg",
+   "titulo": "Operador de Microcomputador (Word, Excel e PowerPoint)",
+   "categoria": "08-cursos",
+   "categoria_nome": "Cursos",
+   "plataforma": "Outros",
+   "emissor": "New Treinner Informática",
+   "data": "2008-01-24",
+   "ano": 2008,
+   "horas": 70,
+   "credencial": null,
+   "tipo": "jpg",
+   "tamanho": 2466564
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/08-cursos/outros/certificado-new-treinner-corel-photoshop-automacao-de-escritorio.jpg",
+   "titulo": "Aplicativos: CorelDRAW, Photoshop, Internet e Automação de Escritório",
+   "categoria": "08-cursos",
+   "categoria_nome": "Cursos",
+   "plataforma": "Outros",
+   "emissor": "New Treinner Informática",
+   "data": "2009-09-22",
+   "ano": 2009,
+   "horas": null,
+   "credencial": null,
+   "tipo": "jpg",
+   "tamanho": 3463253
+  },
+  {
+   "arquivo": "https://ronildosilva.github.io/documentos-publicos/09-curriculo/profile.pdf",
+   "titulo": "Perfil do LinkedIn (exportado)",
+   "categoria": "09-curriculo",
+   "categoria_nome": "Currículo",
+   "plataforma": null,
+   "emissor": "LinkedIn",
+   "data": null,
+   "ano": null,
+   "horas": null,
+   "credencial": null,
+   "tipo": "pdf",
+   "tamanho": 74757
   }
  ]
 }
