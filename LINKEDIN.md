@@ -3,7 +3,7 @@
 Guia de preenchimento do perfil **linkedin.com/in/ronildooliveira**, montado com o método
 `linkedin-profile-optimizer` (scorecard de 9 seções, 2026) a partir do export `Profile.pdf`,
 do export completo da página do perfil (`_raw/linkedin-perfil-atual.md`, gerado por
-`scripts/linkedin-scrape-console.js`), do Lattes, dos currículos, do catálogo de 238 documentos
+`scripts/linkedin-scrape-console.js`), do Lattes, dos currículos, do catálogo de 260 documentos
 e do site do portfólio.
 
 Objetivo assumido: **autoridade técnica + oportunidades** (engenharia de dados e backend,
@@ -168,7 +168,7 @@ Hoje há 1 item: o artigo do SBBD 2023, sem miniatura. Ele continua como item 2.
 
 | #   | Item                   | Link / arquivo                                                                                      | Título sugerido para a miniatura                                              |
 | --- | ---------------------- | --------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| 1   | Portfólio navegável    | https://ronildosilva.github.io/Curriculum-Vitae/                                                    | "238 documentos, 25 instituições, 1.700 h: meu portfólio verificável"         |
+| 1   | Portfólio navegável    | https://ronildosilva.github.io/Curriculum-Vitae/                                                    | "260 documentos, 33 instituições, 1.800 h: meu portfólio verificável"         |
 | 2   | Artigo SBBD 2023 (PDF) | `../documentos-publicos/04-producao-cientifica/predicao-de-tempo-restante-em-processos-de-negocio-sbbd-2023.pdf` | "Deep learning batendo o estado da arte em predição de processos (SBBD 2023)" |
 | 3   | GitHub                 | https://github.com/RonildoSilva                                                                     | "Código dos pipelines, APIs e experimentos de ML"                             |
 
@@ -646,7 +646,7 @@ A seção ainda não existe no perfil. Criar em "Adicionar seção" → "Conquis
 | Radar Acadêmico (GPISE, UniCatólica)                       | 2026        | Radar de evasão no ensino superior com mineração de processos educacionais; código e dados abertos (MIT / CC-BY) | https://doi.org/10.5281/zenodo.23516272 |
 | HCIA AI ATLAS Training CE                                  | 2020 a 2021 | Formação de profissionais para a certificação Huawei HCIA-AI                                                      | `[ ]`                                                                                                   |
 | CLOUD AI DEV CE                                            | 2021        | Projeto de pesquisa em IA e nuvem (UFC)                                                                           | `[ ]`                                                                                                   |
-| Portfólio verificável                                      | 2026        | Site estático com 238 documentos catalogados, gerado por script Python                                            | https://ronildosilva.github.io/Curriculum-Vitae/                                                        |
+| Portfólio verificável                                      | 2026        | Site estático com 260 documentos catalogados, gerado por script Python                                            | https://ronildosilva.github.io/Curriculum-Vitae/                                                        |
 
 ---
 
