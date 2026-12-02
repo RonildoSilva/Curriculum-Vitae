@@ -129,7 +129,7 @@ Alguns resultados:
 
 O que eu resolvo: fontes de dados espalhadas, pipelines frágeis e APIs que não escalam. Integro múltiplas origens, modelo a camada analítica, automatizo o fluxo e entrego dados confiáveis para quem precisa decidir. No setor privado, fiz isso para o mercado financeiro (OSF Digital), para agentes de IA jurídicos (New Rizon) e, hoje, para um SaaS de prevenção de churn em saúde, com RAG e LLM em produção.
 
-Comecei escrevendo meu nome na tela em Turbo Pascal 6.0. Nunca mais parei: 148 cursos e mais de 1.700 horas de formação depois, ainda me divirto aprendendo.
+Comecei escrevendo meu nome na tela em Turbo Pascal 6.0. Nunca mais parei: 154 cursos e mais de 1.800 horas de formação depois, ainda me divirto aprendendo.
 
 Especialidades: Engenharia de Dados, Big Data, Apache Spark, Apache Airflow, AWS, Google Cloud, Databricks, Python, Java, Spring Boot, APIs REST, Machine Learning, Mineração de Processos, Agentes de IA e LLMs.
 
@@ -153,7 +153,7 @@ A few results:
 
 What I fix: scattered data sources, fragile pipelines and APIs that do not scale. I integrate sources, model the analytical layer, automate the flow and deliver reliable data to the people who decide. In the private sector I did this for financial services (OSF Digital), for legal-support AI agents (New Rizon) and, today, for a churn-prevention SaaS in healthcare, with RAG and LLM features in production.
 
-I started by printing my name on screen in Turbo Pascal 6.0 and never stopped: 148 courses and 1,700+ hours of training later, I still enjoy learning.
+I started by printing my name on screen in Turbo Pascal 6.0 and never stopped: 154 courses and 1,800+ hours of training later, I still enjoy learning.
 
 Specialties: Data Engineering, Big Data, Apache Spark, Apache Airflow, AWS, Google Cloud, Databricks, Python, Java, Spring Boot, REST APIs, Machine Learning, Process Mining, AI Agents and LLMs.
 
