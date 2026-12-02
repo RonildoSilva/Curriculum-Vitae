@@ -5,11 +5,11 @@
    ardósia   #5F6B7A  datas e metadados
    névoa     #EEF3F6  fundo do cabeçalho da tabela
    filete    #D5DCE3  linhas divisórias
-   Tipografia: Inter, 9.4pt, A4 com margens de 14 mm. */
+   Tipografia: Lato (embute como TrueType; Inter saía como Type 3), 9.4pt, A4 com margens de 14 mm. */
 :root{--tinta:#1E2433;--marinho:#1B3A5C;--petroleo:#0E7C7B;--ardosia:#5F6B7A;--nevoa:#EEF3F6;--filete:#D5DCE3}
 @page{size:A4;margin:13mm 14mm}
 html{background:#fff}
-body{font-family:Inter,"DejaVu Sans",sans-serif;font-size:9.4pt;line-height:1.42;color:var(--tinta);margin:0;max-width:none;padding:0}
+body{font-family:Lato,Inter,"DejaVu Sans",sans-serif;font-size:9.4pt;line-height:1.42;color:var(--tinta);margin:0;max-width:none;padding:0}
 a{color:var(--petroleo);text-decoration:none}
 h1{font-size:23pt;font-weight:700;letter-spacing:-.02em;color:var(--marinho);margin:0 0 1pt}
 h1+p{font-size:12pt;margin:0;color:var(--petroleo)}
@@ -21,6 +21,8 @@ h3{font-size:10pt;font-weight:600;color:var(--marinho);margin:8pt 0 0;break-afte
 h3+p{margin:0 0 2pt;font-size:8.6pt;color:var(--ardosia)}
 h3+p em{font-style:normal}
 p{margin:3pt 0}
+p,li{text-align:justify}
+h1+p,h1+p+p,h1+p+p+p,h3+p{text-align:left}
 ul{margin:2pt 0 0;padding-left:12pt}
 li{margin:1.6pt 0;break-inside:avoid}
 li::marker{color:var(--petroleo)}
