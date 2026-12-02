@@ -702,7 +702,7 @@ Hoje há 15 cursos listados, misturando inglês, Android e Xamarin com os de dad
 9. Um Curso de C++ Moderno (80 h)
 10. Mastering Microservices Using Java Spring Boot
 
-Os 148 cursos completos ficam no portfólio; o link já está em Destaques.
+Os 154 cursos completos ficam no portfólio; o link já está em Destaques.
 
 ---
 
