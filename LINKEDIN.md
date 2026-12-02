@@ -169,14 +169,14 @@ Hoje há 1 item: o artigo do SBBD 2023, sem miniatura. Ele continua como item 2.
 | #   | Item                   | Link / arquivo                                                                                      | Título sugerido para a miniatura                                              |
 | --- | ---------------------- | --------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
 | 1   | Portfólio navegável    | https://ronildosilva.github.io/Curriculum-Vitae/                                                    | "238 documentos, 25 instituições, 1.700 h: meu portfólio verificável"         |
-| 2   | Artigo SBBD 2023 (PDF) | `portfolio/04-producao-cientifica/predicao-de-tempo-restante-em-processos-de-negocio-sbbd-2023.pdf` | "Deep learning batendo o estado da arte em predição de processos (SBBD 2023)" |
+| 2   | Artigo SBBD 2023 (PDF) | `../documentos-publicos/04-producao-cientifica/predicao-de-tempo-restante-em-processos-de-negocio-sbbd-2023.pdf` | "Deep learning batendo o estado da arte em predição de processos (SBBD 2023)" |
 | 3   | GitHub                 | https://github.com/RonildoSilva                                                                     | "Código dos pipelines, APIs e experimentos de ML"                             |
 
 Rotação: a cada trimestre, se publicar um post com bom desempenho sobre engenharia de dados
 ou IA, ele entra no lugar do item 3.
 
 Se o objetivo virar **busca ativa de vaga**: item 1 vira o PDF do currículo
-(`portfolio/09-curriculo/curriculo-ronildo-silva-msc-de-en.pdf`), item 2 continua o artigo,
+(`../documentos-publicos/09-curriculo/curriculo-ronildo-silva-msc-de-en.pdf`), item 2 continua o artigo,
 item 3 vira o GitHub.
 
 ---
@@ -227,7 +227,7 @@ Professor de ensino superior nos cursos de computação: desenvolvimento web, re
 ```
 
 Competências: Docência · Orientação de TCC · Mineração de Processos · Pesquisa Científica · Desenvolvimento Web · Redes de Computadores · Inteligência Artificial · Design Instrucional · Educação a Distância · Extensão Universitária
-Mídia: `portfolio/04-producao-cientifica/certificado-apresentacao-cbs-2026-radar-de-evasao.pdf`, https://doi.org/10.5281/zenodo.23516272 e `portfolio/05-docencia/declaracao-conteudista-inteligencia-artificial-unicatolica-2026.pdf`
+Mídia: `../documentos-publicos/04-producao-cientifica/certificado-apresentacao-cbs-2026-radar-de-evasao.pdf`, https://doi.org/10.5281/zenodo.23516272 e `../documentos-publicos/05-docencia/declaracao-conteudista-inteligencia-artificial-unicatolica-2026.pdf`
 
 ### 6.3 Fundação Cearense de Pesquisa e Cultura (FCPC) · Desenvolvedor Back-end
 
@@ -302,7 +302,7 @@ Big Data Social: plataforma que integra indicadores de auxílios sociais, educa�
 ```
 
 Competências: Delta Lake · PostgreSQL · Spring Boot · APIs REST · Big Data · Python · Java · Ciência de Dados
-Mídia: https://irislab.ce.gov.br/portfolio-item/ceara-app/ e `portfolio/06-projetos-pesquisa/apresentacao-cge-2022.pdf`
+Mídia: https://irislab.ce.gov.br/portfolio-item/ceara-app/ e `../documentos-publicos/06-projetos-pesquisa/apresentacao-cge-2022.pdf`
 
 ### 6.8 OSF Digital · Desenvolvedor Back-end
 
@@ -330,7 +330,7 @@ Formação de profissionais em Inteligência Artificial para a certificação Hu
 ```
 
 Competências: Machine Learning · Deep Learning · TensorFlow · Docência · Huawei HCIA-AI · Python
-Mídia: `portfolio/03-certificacoes/huawei-certified-academy-instructor.pdf`
+Mídia: `../documentos-publicos/03-certificacoes/huawei-certified-academy-instructor.pdf`
 
 ### 6.10 Insight Data Science Lab (UFC) · Bolsista de Pesquisa, Mestrado
 
@@ -357,7 +357,7 @@ Projeto SENASP Big Data e Inteligência Artificial.
 ```
 
 Competências: Python · REST · MySQL · Machine Learning · Big Data
-Mídia: `portfolio/06-projetos-pesquisa/portfolio-de-projetos-senasp-2019.pdf`
+Mídia: `../documentos-publicos/06-projetos-pesquisa/portfolio-de-projetos-senasp-2019.pdf`
 
 ### 6.12 FUNCAP / UFC · Bolsista de Inovação Tecnológica
 
@@ -371,7 +371,7 @@ Projeto Inteligência Científica e Tecnológica Aplicada à Segurança Pública
 ```
 
 Competências: Visão Computacional · OpenCV · Python · Machine Learning · Biometria · Ciência de Dados
-Mídia: `portfolio/04-producao-cientifica/analise-de-extratores-e-matchers-de-minucias-em-impressoes-digitais.pdf`
+Mídia: `../documentos-publicos/04-producao-cientifica/analise-de-extratores-e-matchers-de-minucias-em-impressoes-digitais.pdf`
 
 ### 6.13 iFactory Solutions · Estagiário em Desenvolvimento de Software
 
@@ -584,25 +584,25 @@ Preencher nome, emissor, data de emissão e, quando houver, ID e URL da credenci
 
 | Nome                                                                 | Emissor                                       | Emissão  | Expira                   | Arquivo no repositório                                                                             |
 | -------------------------------------------------------------------- | --------------------------------------------- | -------- | ------------------------ | -------------------------------------------------------------------------------------------------- |
-| HCIA-AI V3, Huawei Certified ICT Associate, Artificial Intelligence  | Huawei                                        | fev 2024 | `[ ]` (HCIA vale 3 anos) | `portfolio/03-certificacoes/hcia-ai-v3-huawei-certified-ict-associate-artificial-intelligence.pdf` |
-| Huawei Certified Academy Instructor                                  | Huawei                                        | fev 2021 | Não expira               | `portfolio/03-certificacoes/huawei-certified-academy-instructor.pdf`                               |
-| Huawei Certified ICT Associate, 5G                                   | Huawei                                        | 2020     | `[ ]`                    | `portfolio/03-certificacoes/huawei-certified-ict-associate-5g.pdf`                                 |
-| Google Cloud Arcade Facilitator (GCAF25C1)                           | Google Cloud                                  | 2025     | Não expira               | `portfolio/03-certificacoes/google-cloud-arcade-facilitator-gcaf25c1.pdf`                          |
-| Preparing for the Google Cloud Professional Data Engineer Exam       | Google Cloud / Coursera                       | jul 2019 | Não expira               | `portfolio/03-certificacoes/`                                                                      |
-| Preparing for the Google Cloud Associate Cloud Engineer Exam         | Google Cloud / Coursera                       | out 2019 | Não expira               | `portfolio/03-certificacoes/`                                                                      |
-| Data Engineering with Google Cloud (especialização)                  | Google Cloud / Coursera                       | 2019     | Não expira               | `portfolio/08-cursos/coursera/`                                                                    |
-| Architecting with Google Compute Engine (especialização)             | Google Cloud / Coursera                       | 2019     | Não expira               | `portfolio/08-cursos/coursera/`                                                                    |
-| Advanced Machine Learning with TensorFlow on GCP (especialização)    | Google Cloud / Coursera                       | 2019     | Não expira               | `portfolio/08-cursos/coursera/`                                                                    |
-| Algorithms Specialization (4 cursos)                                 | Stanford University / Coursera                | 2020     | Não expira               | `portfolio/08-cursos/coursera/`                                                                    |
-| Process Mining: Data Science in Action                               | Eindhoven University of Technology / Coursera | 2020     | Não expira               | `portfolio/08-cursos/coursera/`                                                                    |
-| Scrum Foundation Professional Certificate (SFPC)                     | CertiProf                                     | 2019     | Não expira               | `portfolio/03-certificacoes/scrum-foundation-professional-certificate-sfpc.pdf`                    |
-| DevOps Essentials Professional Certificate (DEPC)                    | CertiProf                                     | 2019     | Não expira               | `portfolio/03-certificacoes/devops-essentials-professional-certificate-depc-pt.pdf`                |
-| AWS Machine Learning Foundations                                     | Udacity (programa AWS)                        | 2021     | Não expira               | `portfolio/08-cursos/outros/`                                                                      |
+| HCIA-AI V3, Huawei Certified ICT Associate, Artificial Intelligence  | Huawei                                        | fev 2024 | `[ ]` (HCIA vale 3 anos) | `../documentos-publicos/03-certificacoes/hcia-ai-v3-huawei-certified-ict-associate-artificial-intelligence.pdf` |
+| Huawei Certified Academy Instructor                                  | Huawei                                        | fev 2021 | Não expira               | `../documentos-publicos/03-certificacoes/huawei-certified-academy-instructor.pdf`                               |
+| Huawei Certified ICT Associate, 5G                                   | Huawei                                        | 2020     | `[ ]`                    | `../documentos-publicos/03-certificacoes/huawei-certified-ict-associate-5g.pdf`                                 |
+| Google Cloud Arcade Facilitator (GCAF25C1)                           | Google Cloud                                  | 2025     | Não expira               | `../documentos-publicos/03-certificacoes/google-cloud-arcade-facilitator-gcaf25c1.pdf`                          |
+| Preparing for the Google Cloud Professional Data Engineer Exam       | Google Cloud / Coursera                       | jul 2019 | Não expira               | `../documentos-publicos/03-certificacoes/`                                                                      |
+| Preparing for the Google Cloud Associate Cloud Engineer Exam         | Google Cloud / Coursera                       | out 2019 | Não expira               | `../documentos-publicos/03-certificacoes/`                                                                      |
+| Data Engineering with Google Cloud (especialização)                  | Google Cloud / Coursera                       | 2019     | Não expira               | `../documentos-publicos/08-cursos/coursera/`                                                                    |
+| Architecting with Google Compute Engine (especialização)             | Google Cloud / Coursera                       | 2019     | Não expira               | `../documentos-publicos/08-cursos/coursera/`                                                                    |
+| Advanced Machine Learning with TensorFlow on GCP (especialização)    | Google Cloud / Coursera                       | 2019     | Não expira               | `../documentos-publicos/08-cursos/coursera/`                                                                    |
+| Algorithms Specialization (4 cursos)                                 | Stanford University / Coursera                | 2020     | Não expira               | `../documentos-publicos/08-cursos/coursera/`                                                                    |
+| Process Mining: Data Science in Action                               | Eindhoven University of Technology / Coursera | 2020     | Não expira               | `../documentos-publicos/08-cursos/coursera/`                                                                    |
+| Scrum Foundation Professional Certificate (SFPC)                     | CertiProf                                     | 2019     | Não expira               | `../documentos-publicos/03-certificacoes/scrum-foundation-professional-certificate-sfpc.pdf`                    |
+| DevOps Essentials Professional Certificate (DEPC)                    | CertiProf                                     | 2019     | Não expira               | `../documentos-publicos/03-certificacoes/devops-essentials-professional-certificate-depc-pt.pdf`                |
+| AWS Machine Learning Foundations                                     | Udacity (programa AWS)                        | 2021     | Não expira               | `../documentos-publicos/08-cursos/outros/`                                                                      |
 | Scrum Master Certification by LearnQuest                             | Coursera                                      | `[ ]`    | Não expira               | já no perfil                                                                                       |
 | Engineer Data for Predictive Modeling with BigQuery ML (Skill Badge) | Google Cloud                                  | `[ ]`    | Não expira               | já no perfil                                                                                       |
 | Prepare Data for ML APIs on Google Cloud (Skill Badge)               | Google Cloud                                  | `[ ]`    | Não expira               | já no perfil                                                                                       |
 | Prep Tech 24 (300 h, engenharia de dados)                            | Ada Tech                                      | 2024     | Não expira               | `[ ]`                                                                                              |
-| EF English Level 16, Upper Advanced (CEFR C2)                        | EF English Live                               | `[ ]`    | Não expira               | `portfolio/02-idiomas/ef-level-16-upper-advanced-cefr-level-c2.pdf`                                |
+| EF English Level 16, Upper Advanced (CEFR C2)                        | EF English Live                               | `[ ]`    | Não expira               | `../documentos-publicos/02-idiomas/ef-level-16-upper-advanced-cefr-level-c2.pdf`                                |
 
 Remover do LinkedIn: a segunda "Huawei Certification HCIA-AI" (duplicada), o segundo "Scrum Foundation
 Professional Certificate" (duplicado), "CertiProf Continuous Learner" (não é credencial) e "Formando

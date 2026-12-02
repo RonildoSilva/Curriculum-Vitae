@@ -1,6 +1,6 @@
 ---
 name: criar-cv
-description: Gera um currículo em Markdown sob medida para uma vaga específica, a partir das fontes deste repositório (LINKEDIN.md, exports do LinkedIn em _raw/, PDFs em portfolio/, catálogo) e de evidência real no histórico git dos repositórios de trabalho. Use sempre que o usuário pedir um CV, currículo, resume ou "candidatura" para uma vaga, colar uma descrição de vaga, apontar um arquivo em cvs/_raw/, ou pedir para "adaptar o currículo" a uma empresa. Também use quando pedirem uma análise de aderência (fit, gap, "tenho chance?") entre o perfil e uma vaga, mesmo sem pedir o CV, quando colarem perguntas de triagem ou de entrevista de uma vaga ("qual seu nível em...", "descreva uma situação...", pretensão salarial) e quando pedirem o PDF de um currículo.
+description: Gera um currículo em Markdown sob medida para uma vaga específica, a partir das fontes deste repositório (LINKEDIN.md, exports do LinkedIn em _raw/, PDFs em ../documentos-publicos/, catálogo) e de evidência real no histórico git dos repositórios de trabalho. Use sempre que o usuário pedir um CV, currículo, resume ou "candidatura" para uma vaga, colar uma descrição de vaga, apontar um arquivo em cvs/_raw/, ou pedir para "adaptar o currículo" a uma empresa. Também use quando pedirem uma análise de aderência (fit, gap, "tenho chance?") entre o perfil e uma vaga, mesmo sem pedir o CV, quando colarem perguntas de triagem ou de entrevista de uma vaga ("qual seu nível em...", "descreva uma situação...", pretensão salarial) e quando pedirem o PDF de um currículo.
 ---
 
 # Criar CV sob medida para uma vaga
@@ -30,9 +30,9 @@ Leia `references/fontes.md` para saber onde cada fato mora. Em resumo:
   Fonte para datas e cargos oficiais.
 - `CLAUDE.md` e `README.md`: formação, certificações, publicações, docência e pesquisa com links
   para os PDFs.
-- `portfolio/09-curriculo/*.pdf`: currículos anteriores (use `pdftotext -layout`). Às vezes trazem
+- `../documentos-publicos/09-curriculo/*.pdf`: currículos anteriores (use `pdftotext -layout`). Às vezes trazem
   detalhes que sumiram do LinkedIn, como o nome de um projeto.
-- `portfolio/04-producao-cientifica/*.pdf`: para descrever método experimental com precisão
+- `../documentos-publicos/04-producao-cientifica/*.pdf`: para descrever método experimental com precisão
   (datasets, métricas, partição) quando a vaga valoriza perfil analítico.
 - `data/catalogo.json`: metadados de todos os documentos.
 

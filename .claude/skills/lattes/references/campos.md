@@ -191,7 +191,7 @@ Tamanho-alvo: 8 a 15 cursos, os mais recentes e aderentes primeiro. Para remover
 
 | Fato nas fontes do repositório | Seção no Lattes |
 | --- | --- |
-| Artigo em congresso (`portfolio/04-producao-cientifica/`) | Trabalhos publicados em anais de eventos + Apresentação de trabalho e palestra + Participação em eventos |
+| Artigo em congresso (`../documentos-publicos/04-producao-cientifica/`) | Trabalhos publicados em anais de eventos + Apresentação de trabalho e palestra + Participação em eventos |
 | Certificado de apresentação | Apresentação de trabalho (comprova; não cria produção nova) |
 | Pacote Zenodo / repositório GitHub público | Software sem registro |
 | Aluno coautor | Orientação (TCC ou IC) |
@@ -202,8 +202,8 @@ Tamanho-alvo: 8 a 15 cursos, os mais recentes e aderentes primeiro. Para remover
 | Software com registro no INPI | Patentes e Registros → Programa de Computador Registrado |
 | Banca de TCC | Bancas → Participação em bancas de trabalhos de conclusão |
 | Emprego novo (`LINKEDIN.md` seção 6) | Atuação profissional + resumo |
-| Certificação profissional com exame (`portfolio/03-certificacoes/`) | Dados gerais → Outras informações relevantes; nunca Formação complementar sem carga horária, nem Prêmios e títulos |
-| Curso livre (`portfolio/08-cursos/`) | Formação complementar, só o que passa nos três filtros de [o que entra](#formação-complementar-o-que-entra) |
+| Certificação profissional com exame (`../documentos-publicos/03-certificacoes/`) | Dados gerais → Outras informações relevantes; nunca Formação complementar sem carga horária, nem Prêmios e títulos |
+| Curso livre (`../documentos-publicos/08-cursos/`) | Formação complementar, só o que passa nos três filtros de [o que entra](#formação-complementar-o-que-entra) |
 | Best Paper, menção honrosa | Prêmios e títulos |
 | Declaração de conteudista (e-book, videoaulas) | Produção Técnica → Desenvolvimento de material didático ou instrucional, com popularização de CeT sim; se o e-book tiver ISBN, também Livros e capítulos |
 | Certificado de organizador de curso ou evento | Eventos → Organização de eventos; só vira Curso de curta duração ministrado com comprovante de ministrante |

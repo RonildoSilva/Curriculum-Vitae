@@ -52,11 +52,6 @@ __pycache__/
 .ipynb_checkpoints/
 legacy/
 
-# ---------------------------------------------------------------
-# Exceções revisadas: documentos do portfólio cujo nome casa com
-# um padrão acima, mas que foram conferidos e não têm dado sensível.
-# ---------------------------------------------------------------
-!portfolio/01-formacao-academica/poscomp-exame-nacional-pos-graduacao-em-computacao.pdf
 _raw/
 # Sistema / editores
 desktop.ini

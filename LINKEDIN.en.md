@@ -88,11 +88,11 @@ Today there is 1 item (the SBBD 2023 paper, no thumbnail). Keep it as item 2, ad
 | # | Item | Link / file | Thumbnail title (1200 x 627 px) |
 |---|---|---|---|
 | 1 | Browsable portfolio | https://ronildosilva.github.io/Curriculum-Vitae/ | "238 documents, 25 institutions, 1,700 hours: my verifiable portfolio" |
-| 2 | SBBD 2023 paper (PDF) | `portfolio/04-producao-cientifica/predicao-de-tempo-restante-em-processos-de-negocio-sbbd-2023.pdf` | "Deep learning beating the state of the art in process prediction (SBBD 2023)" |
+| 2 | SBBD 2023 paper (PDF) | `../documentos-publicos/04-producao-cientifica/predicao-de-tempo-restante-em-processos-de-negocio-sbbd-2023.pdf` | "Deep learning beating the state of the art in process prediction (SBBD 2023)" |
 | 3 | GitHub | https://github.com/RonildoSilva | "Code behind the pipelines, APIs and ML experiments" |
 
 If the goal becomes an active job search: item 1 becomes the résumé PDF
-(`portfolio/09-curriculo/curriculo-ronildo-silva-msc-de-en.pdf`).
+(`../documentos-publicos/09-curriculo/curriculo-ronildo-silva-msc-de-en.pdf`).
 
 ---
 
@@ -136,7 +136,7 @@ University lecturer in computing programs: web development, computer networks, c
 ```
 
 Skills: Teaching · Thesis Supervision · Process Mining · Scientific Research · Web Development · Computer Networks · Artificial Intelligence · Instructional Design · Online Education · University Outreach
-Media: `portfolio/04-producao-cientifica/certificado-apresentacao-cbs-2026-radar-de-evasao.pdf`, https://doi.org/10.5281/zenodo.23516272 and `portfolio/05-docencia/declaracao-conteudista-inteligencia-artificial-unicatolica-2026.pdf`
+Media: `../documentos-publicos/04-producao-cientifica/certificado-apresentacao-cbs-2026-radar-de-evasao.pdf`, https://doi.org/10.5281/zenodo.23516272 and `../documentos-publicos/05-docencia/declaracao-conteudista-inteligencia-artificial-unicatolica-2026.pdf`
 
 ### 5.3 Fundação Cearense de Pesquisa e Cultura (FCPC) · Backend Developer
 

@@ -1,6 +1,6 @@
 ---
 name: lattes
-description: Orienta o preenchimento do Currículo Lattes campo a campo e verifica e valida o Lattes contra as fontes deste repositório (catálogo, README, LINKEDIN.md, certificados em portfolio/, registros Zenodo). Use sempre que o usuário mencionar Lattes, CNPq, "atualizar o currículo" acadêmico, apontar um PDF em _raw/lattes/, pedir "o que colar em cada campo", ou quando surgir produção nova (artigo, certificado de apresentação, software/DOI, orientando, projeto, disciplina, emprego) que precise ir para o Lattes. Também use para auditar o Lattes antes de edital de pós, concurso ou bolsa ("meu Lattes está atualizado?", "falta alguma coisa?").
+description: Orienta o preenchimento do Currículo Lattes campo a campo e verifica e valida o Lattes contra as fontes deste repositório (catálogo, README, LINKEDIN.md, certificados em ../documentos-publicos/, registros Zenodo). Use sempre que o usuário mencionar Lattes, CNPq, "atualizar o currículo" acadêmico, apontar um PDF em _raw/lattes/, pedir "o que colar em cada campo", ou quando surgir produção nova (artigo, certificado de apresentação, software/DOI, orientando, projeto, disciplina, emprego) que precise ir para o Lattes. Também use para auditar o Lattes antes de edital de pós, concurso ou bolsa ("meu Lattes está atualizado?", "falta alguma coisa?").
 ---
 
 # Lattes: preencher, verificar e validar
